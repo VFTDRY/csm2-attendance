@@ -1,0 +1,1 @@
+const MECH_ROLLS = Array.from({length:55}, (_, i) => String(i).padStart(2, "0"));
